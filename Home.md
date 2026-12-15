@@ -1,6 +1,6 @@
 # Minomeet AI
 
-![Minomeet AI logo](https://raw.githubusercontent.com/shareefmx/Minomeet/main/design/logo-master.png)
+<img src="https://raw.githubusercontent.com/shareefmx/Minomeet/main/design/logo-master.png" width="120" alt="Minomeet AI logo" />
 
 Minomeet AI is a privacy-first, open-source desktop meeting assistant built with Tauri v2, Rust, React, and TypeScript. It records microphone and system audio locally without joining your calls as a bot, transcribes speech on your device using Parakeet or Whisper, generates structured Minutes of Meeting (MOM) and follow-up emails, and lets you ask questions across your local meeting library.
 
