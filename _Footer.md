@@ -1,0 +1,1 @@
+Minomeet AI documentation · MIT License · Maintained by [@shareefmx](https://github.com/shareefmx) · [Repository](https://github.com/shareefmx/Minomeet) · [Website](https://www.minomeet.in) · [Issues](https://github.com/shareefmx/Minomeet/issues)
